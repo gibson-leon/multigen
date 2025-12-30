@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiGen</title>
+    <link rel="shortcut icon" href="assets/img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="preload" href="assets/fonts/RadingRegular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Bold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Medium.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-SemiBold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/css/intlTelInput.css">
+</head>
+
+<body>
+    <div class="wrapper" id="scrollsmoother-container">
+        <main>
+            <header>
+                <!-- Preloader -->
+                <div class="preloader d-flex justify-content-center" id="preloader">
+                    <!-- Image Container -->
+                    <div class="image-container">
+                        <img width="300px" class=" puff-in-center " src="assets/img/logo/logo.png">
+                    </div>
+                </div>
+                <!-- Navigation Header -->
+                <nav class="navbar navbar-expand-lg purble-gradient" id="mainNavbar">
+                    <div class="container">
+                        <!-- Left: Hamburger Menu -->
+                        <button class="hamburger-btn " id="menuToggle">
+                            <img width="20px" src="assets/img/menu_open.svg" alt="" class="fade-effect"
+                                fade-direction="bottom" fade-time="1.2">
+                            <span class="ms-2 text-white" data-splitting data-onovo-scroll>Menu</span>
+                        </button>
+                        <!-- Center: Logo -->
+                        <a class="navbar-brand mx-auto fade-effect" fade-direction="bottom" fade-time="1.2" href="#"
+                            id="logo">
+                            <img class="img-fluid white-triangle" width="180px" src="assets/img/logo/logo.png" alt="">
+                            <img class="img-fluid white-logo" width="90px" src="assets/img/logo/white.png" alt="">
+                        </a>
+                        <!-- Right: Book a Call -->
+                        <div class="d-flex align-items-center gap-2 cus-nav">
+                            <a href="tel:+1234567890" class="book-btn btn-text">
+                                <span> Book A Call</span>
+                                <span> Book A Call</span>
+                            </a>
+                            <img class="search-ico" src="assets/img/icon/search.svg" onclick="openSearch()" alt="">
+                        </div>
+                    </div>
+                </nav>
+                <!-- Left Slide Menu -->
+                <div class="slide-menu" id="menuModal">
+                    <div class="slide-menu-content">
+                        <div class="slide-menu-header">
+                            <h4 class="slide-menu-title">Menu</h4>
+                            <button class="menu-close" id="menuClose">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="slide-menu-body">
+                            <ul class="menu-items">
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#home">
+                                        <i class="fas fa-home"></i>
+                                        Home
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#about">
+                                        <i class="fas fa-info-circle"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#services">
+                                        <i class="fas fa-building"></i>
+                                        Project One
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#portfolio">
+                                        <i class="fas fa-globe"></i>
+                                        The MultiGen Universe
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#blog">
+                                        <i class="fas fa-envelope"></i>
+                                        Contact
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#contact">
+                                        <i class="fas fa-user-plus"></i>
+                                        Register Interest
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-menu-footer">
+                            <div class="contact-info">
+                                <p><i class="fas fa-phone"></i> +91 8008791100</p>
+                                <p><i class="fas fa-envelope"></i>common.digital@multigen.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Overlay -->
+                <div class="menu-overlay" id="menuOverlay"></div>
+            </header>
+
+            <section class="leader-details">
+                <div class="container">
+                    <div class="heading">
+                        <h2 data-splitting data-onovo-scroll>Our Board of Directors</h2>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-5">
+
+                            <div class="leadership-card">
+
+                                <img class="img-fluid w-100" src="assets/img/card/leadership/card07.webp" alt="">
+                                <div class="leadership-card-details">
+                                    <h5 data-splitting data-onovo-scroll> Rohit Sinha</h5>
+                                    <p class="" data-splitting data-onovo-scroll>AVP - Marketing</p>
+                                    <div class="cus-nav text-center">
+                                        <button id="leaderToggle" class="view-btn btn-text">
+                                            <span>view more</span>
+                                            <span>view more</span> </button>
+                                    </div>
+                                    <a href="https://www.linkedin.com/in/rohit-sinha-a736a423/"
+                                        target="_blank">
+                                    <div class="linkedIN-icon" style="bottom:10px ;">
+                                        <img src="assets/img/icon/linkedin.svg" alt="">
+                                    </div></a>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-7">
+                            <p> Avisionary and dynamic leader, is the Founder & Chairman of Puravankara Limited – one of
+                                India’s most admired and trusted real estate brands. Under his guidance and decisive
+                                leadership, the company has built an impressive portfolio of completed residential and
+                                commercial properties across nine cities.
+                                A developer extraordinaire, Ravi prioritises all business decisions, keeping the
+                                company’s long-term trust and credibility among stakeholders in mind. He established a
+                                strong framework of good corporate governance and decided not to deal with unaccounted
+                                money from the very beginning. This was unheard of in the early 70s and is one of the
+                                most distinguishing features of the company’s culture even today. It helped lay a strong
+                                foundation for the brand Puravankara based on transparency and ethical practices.</p>
+
+                            <p>This also helped Puravankara Limited secure one of the first foreign direct investments
+                                (FDI) in the Indian real estate market in 2005. The group then established a joint
+                                venture (JV) with Keppel Land, a development company owned by the Singapore Government.
+                            </p>
+                        </div>
+                        <div class="leadText mt-4">
+
+                            <p>Under Ravi Puravankara's strategic leadership, Puravankara Limited made history by
+                                becoming one of the early real estate players to list on the Indian stock exchanges in
+                                2007. In 2008, Provident Housing Limited, a wholly owned subsidiary, was established
+                                under his aegis to address the aspirations of upwardly mobile Indians and first-home
+                                buyers. Further, in December 2020, the Company successfully mobilised US$ 76 million
+                                from the International Finance Corporation (IFC) and IFC Emerging Asia Fund (EAF) for
+                                investment in Provident Housing. Subsequently, he led the launch of Purva Land to cater
+                                to the needs of people desirous of plotted developments.</p>
+                            <p>A visionary and dynamic leader, is the Founder & Chairman of Puravankara Limited – one of
+                                India’s most admired and trusted real estate brands. Under his guidance and decisive
+                                leadership, the company has built an impressive portfolio of completed residential and
+                                commercial properties across nine cities.</p>
+                            <p>A developer extraordinaire, Ravi prioritises all business decisions, keeping the
+                                company’s long-term trust and credibility among stakeholders in mind. He established a
+                                strong framework of good corporate governance and decided not to deal with unaccounted
+                                money from the very beginning. This was unheard of in the early 70s and is one of the
+                                most distinguishing features of the company’s culture even today. It helped lay a strong
+                                foundation for the brand Puravankara based on transparency and ethical practices.</p>
+
+                            <p>This also helped Puravankara Limited secure one of the first foreign direct investments
+                                (FDI) in the Indian real estate market in 2005. The group then established a joint
+                                venture (JV) with Keppel Land, a development company owned by the Singapore Government.
+                            </p>
+
+                            <p>Under Ravi Puravankara's strategic leadership, Puravankara Limited made history by
+                                becoming one of the early real estate players to list on the Indian stock exchanges in
+                                2007. In 2008, Provident Housing Limited, a wholly owned subsidiary, was established
+                                under his aegis to address the aspirations of upwardly mobile Indians and first-home
+                                buyers. Further, in December 2020, the Company successfully mobilised US$ 76 million
+                                from the International Finance Corporation (IFC) and IFC Emerging Asia Fund (EAF) for
+                                investment in Provident Housing. Subsequently, he led the launch of Purva Land to cater
+                                to the needs of people desirous of plotted developments.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <div class="whatsapp-container">
+                <a href="#" class="whatsapp-button" id="whatsappBtn">
+                    <div class="whatsapp-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.051 3.488" />
+                        </svg>
+                    </div>
+
+                </a>
+            </div>
+            <div class="search-overlay" id="searchOverlay">
+                <div class="search-container">
+                    <!-- <input type="text" class="search-input" placeholder="Search..." > -->
+                    <div class="row justify-content-center" id="searchInput">
+                        <div class="col-lg-12">
+                            <div class="property-search" id="propertySearchPanel">
+                                <button class="close-btn" onclick="closeSearch()">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                                <div class="row g-3 align-items-center">
+                                    <!-- Location Search -->
+                                    <div class="col-lg-3 col-md-6 position-relative">
+                                        <input style="background-color: #FCF8F1;" type="text" class="form-control"
+                                            id="locationSearch" placeholder="Search by City / Project"
+                                            autocomplete="off" onclick="toggleLocationDropdown()"
+                                            onkeyup="filterLocations()" onchange="toggleSubtext()">
+                                        <span class="property-subtext text-dark" style="left: 11%;">All Locations</span>
+                                        <span class="property-subicon"><i class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="locationDropdown">
+                                            <div class="location-item"
+                                                onclick="selectLocation('Lorem Heights (Central City)')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Lorem Heights (Central City)</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Downtown Plaza')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Downtown Plaza</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Riverside Towers')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Riverside Towers</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Sunset Gardens')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Sunset Gardens</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Property Type -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="propertyType"
+                                            placeholder="Property Type" readonly onclick="togglePropertyDropdown()"
+                                            onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="propertyDropdown">
+                                            <div class="location-item" onclick="selectProperty('Apartment')">
+                                                <span>Apartment</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('House')">
+                                                <span>House</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Villa')">
+                                                <span>Villa</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Condo')">
+                                                <span>Condo</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Townhouse')">
+                                                <span>Townhouse</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Bedrooms -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="bedrooms" placeholder="Bedrooms"
+                                            readonly onclick="toggleBedroomsDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="bedroomsDropdown">
+                                            <div class="location-item" onclick="selectBedrooms('1 Bedroom')">
+                                                <span>1 Bedroom</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('2 Bedrooms')">
+                                                <span>2 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('3 Bedrooms')">
+                                                <span>3 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('4 Bedrooms')">
+                                                <span>4 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('5+ Bedrooms')">
+                                                <span>5+ Bedrooms</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Price Range -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="priceRange" placeholder="Price"
+                                            readonly onclick="togglePriceDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="priceDropdown">
+                                            <div class="location-item" onclick="selectPrice('Under 1Cr')">
+                                                <span>Under 1Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('2Cr')">
+                                                <span>2Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('3Cr')">
+                                                <span>3Cr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Search Button -->
+                                    <div class="col-lg-3 col-md-12">
+                                        <button class="btn btn-search w-100" onclick="searchProperties()">
+                                            <i class="fas fa-search me-2"></i>
+                                            Show All Results
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Toggle Button -->
+            <div class="multi-adv">
+                <div class="container">
+                    <div class="text-center">
+                        <button id="footerToggle" class="ft-toggle-btn">
+                            <img class="img-fluid" src="assets/img/icon/down-arrow.svg" alt="">
+                        </button>
+                        <div class="mul-ft-text">
+                            <p class="fw-bold fade-effect" fade-direction="bottom" fade-time="1.1">Gated Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Gated Community in
+                                Bangalore | Gated Community in Hosa Road, Bangalore | Gated Community in Electronic
+                                City, Bangalore | Gated Community in Sarjapur Road, Bangalore | Gated Community in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Luxury
+                                Apartments:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Luxury Apartments in
+                                Bangalore | Luxury Apartments in Hosa Road, Bangalore | Luxury Apartments in Electronic
+                                City, Bangalore | Luxury Apartments in Sarjapur Road, Bangalore | Luxury Apartments in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Real Estate
+                                Developer:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Real Estate Developer
+                                in Bangalore | Real Estate Developer in Hosa Road, Bangalore | Real Estate Developer in
+                                Electronic City, Bangalore | Real Estate Developer in Sarjapur Road, Bangalore | Real
+                                Estate Developer in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Properties
+                                in Bangalore | Residential Properties in Hosa Road, Bangalore | Residential Properties
+                                in Electronic City, Bangalore | Residential Properties in Sarjapur Road, Bangalore |
+                                Residential Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Projects:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Projects in
+                                Bangalore | Residential Projects in Hosa Road, Bangalore | Residential Projects in
+                                Electronic City, Bangalore | Residential Projects in Sarjapur Road, Bangalore |
+                                Residential Projects in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Premium
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Premium Properties in
+                                Bangalore | Premium Properties in Hosa Road, Bangalore | Premium Properties in
+                                Electronic City, Bangalore | Premium Properties in Sarjapur Road, Bangalore | Premium
+                                Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Community
+                                in Bangalore | Residential Community in Hosa Road, Bangalore | Residential Community in
+                                Electronic City, Bangalore | Residential Community in Sarjapur Road, Bangalore |
+                                Residential Community in Koramangala, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="ft-main">
+                <div class="ft-container">
+                    <div class="row">
+                        <!-- Contact Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Contact Us</h6>
+                                <div class="ft-contact-info">
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-map-marker-alt ft-contact-icon"></i>
+                                        <div class="ft-contact-text">
+                                            Ramky House: 2JHM+3RQ, Service Rd, <br> Chelekare,Kalyan Nagar,<br>
+                                            Bengaluru, Karnataka 560043
+                                        </div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-phone ft-contact-icon"></i>
+                                        <div class="ft-contact-text">+91 8008791100</div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-envelope ft-contact-icon"></i>
+                                        <div class="ft-contact-text">common.digital@multigen.in</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Work With Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Work With Us</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Enquire</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Schedule A Site Visit</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Our Story Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Our Story</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">About Us</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Sustainability</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Design</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Projects Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Projects</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Residential</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Commercial</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Media Center Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Media Center</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">In The News</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Press Release</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Media Gallery</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Investor Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Investor Section</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Financials</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Investor Information</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Governance & Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Compliances</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">CSR</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Social Media Section -->
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="ft-social-section">
+                                <div class="ft-social-title" data-splitting data-onovo-scroll>FOLLOW US ON</div>
+                                <div class="ft-social-links">
+                                    <a href="https://www.facebook.com/profile.php?id=61577350798417" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-facebook-f ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/multigen-india/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-linkedin ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/multigenindia/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-instagram ft-social-icon"></i>
+                                    </a>
+                                    <a href="#" class="ft-social-link">
+                                        <i class="fab fa-youtube ft-social-icon"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="copy-right" data-splitting data-onovo-scroll>
+                <a href="">Privacy Policy</a>|
+                <a href="">Terms of Use</a>|
+                <a href="">© 2025 MultiGen. All rights reserved.</a>
+            </div>
+            <!-- back to top -->
+            <div class="back-to-top">
+                <a href="#">
+                    <div class="back-toop-tooltip"><span>Back To Top</span></div>
+                    <img width="30px" class="img-fluid" src="assets/img/icon/scroll.svg" alt="">
+                </a>
+            </div>
+            <!-- Bootstrap JS -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <script src="assets/js/main.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+                crossorigin="anonymous"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollSmoother.min.js"></script>
+            <script src="assets/js/counter.js"></script>
+            <script src="assets/js/sout.js"></script>
+            <script src="assets/js/splitting.js"></script>
+            <script src="assets/js/fade.js"></script>
+            <script src="assets/js/text-ani.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/js/intlTelInput.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/js/intlTelInput.min.js"></script>
+            <script>
+                const input = document.querySelector("#phone");
+                window.intlTelInput(input, {
+                    initialCountry: "in", // Set India as the initial country
+                    preferredCountries: ["in", "us", "gb"], // India will appear at the top
+                    onlyCountries: ["in", "us", "gb", "au", "ca", "de", "fr", "jp", "sg",
+                        "ae"
+                    ], // Include India and other common countries
+                    separateDialCode: true, // Shows the dial code separately (e.g., +91)
+                    showFlags: true, // Ensure flags are shown
+                    autoPlaceholder: "aggressive", // Show country-specific placeholder
+                    formatOnDisplay: true, // Format the number as you type
+                    geoIpLookup: callback => {
+                        fetch("https://ipapi.co/json")
+                            .then(res => res.json())
+                            .then(data => callback(data.country_code))
+                            .catch(() => callback("in")); // Fallback to India instead of US
+                    },
+                    loadUtils: () => import("/intl-tel-input/js/utils.js?1757425287804"),
+                });
+            </script>
+            <script>
+            </script>
+        </main>
+    </div>
+</body>
+
+</html>

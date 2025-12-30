@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiGen</title>
+    <link rel="shortcut icon" href="assets/img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="preload" href="assets/fonts/RadingRegular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Bold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Medium.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-SemiBold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/css/intlTelInput.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="wrapper" id="scrollsmoother-container">
+        <main>
+            <header>
+                <!-- Preloader -->
+                <div class="preloader d-flex justify-content-center" id="preloader">
+                    <!-- Image Container -->
+                    <div class="image-container">
+                        <img width="300px" class=" puff-in-center " src="assets/img/logo/logo.png">
+                    </div>
+                </div>
+                <!-- Navigation Header -->
+                <nav class="navbar navbar-expand-lg " id="mainNavbar">
+                    <div class="container">
+                        <!-- Left: Hamburger Menu -->
+                        <button class="hamburger-btn " id="menuToggle">
+                            <img width="20px" src="assets/img/menu_open.svg" alt="" class="fade-effect"
+                                fade-direction="bottom" fade-time="1.2">
+                            <span class="ms-2 text-white" data-splitting data-onovo-scroll>Menu</span>
+                        </button>
+                        <!-- Center: Logo -->
+                        <a class="navbar-brand mx-auto fade-effect" fade-direction="bottom" fade-time="1.2" href="#"
+                            id="logo">
+                            <img class="img-fluid white-triangle" width="180px" src="assets/img/logo/logo.png" alt="">
+                            <img class="img-fluid white-logo" width="90px" src="assets/img/logo/white.png" alt="">
+                        </a>
+                        <!-- Right: Book a Call -->
+                        <div class="d-flex align-items-center gap-2 cus-nav">
+                            <a href="tel:+1234567890" class="book-btn btn-text">
+                                <span> Book A Call</span>
+                                <span> Book A Call</span>
+                            </a>
+                            <img class="search-ico" src="assets/img/icon/search.svg" onclick="openSearch()" alt="">
+                        </div>
+                    </div>
+                </nav>
+                <!-- Left Slide Menu -->
+                <div class="slide-menu" id="menuModal">
+                    <div class="slide-menu-content">
+                        <div class="slide-menu-header">
+                            <h4 class="slide-menu-title">Menu</h4>
+                            <button class="menu-close" id="menuClose">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="slide-menu-body">
+                            <ul class="menu-items">
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#home">
+                                        <i class="fas fa-home"></i>
+                                        Home
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#about">
+                                        <i class="fas fa-info-circle"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#services">
+                                        <i class="fas fa-building"></i>
+                                        Project One
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#portfolio">
+                                        <i class="fas fa-globe"></i>
+                                        The MultiGen Universe
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#blog">
+                                        <i class="fas fa-envelope"></i>
+                                        Contact
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#contact">
+                                        <i class="fas fa-user-plus"></i>
+                                        Register Interest
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-menu-footer">
+                            <div class="contact-info">
+                                <p><i class="fas fa-phone"></i> +91 8008791100</p>
+                                <p><i class="fas fa-envelope"></i>common.digital@multigen.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Overlay -->
+                <div class="menu-overlay" id="menuOverlay"></div>
+            </header>
+            <!-- Hero Section -->
+            <section class="resident" data-bg="url('assets/img/banner/resident-banner.webp')">
+
+                <div class="banner-title">
+                    <h4 data-tracking-contract data-scroll> Residential</h4>
+                </div>
+                <button class="resident-btn"><a href="#resident-book"><span>Claim-Offer</span></a></button>
+            </section>
+            <!-- Toggle Button -->
+            <section class="register-head">
+                <div class="container">
+                    <h3 class="regsiter-main">Residential Projects in Bengaluru</h3>
+                    <div class="text-center">
+                        <p class="text-center mb-0">Rorem ipsum dolor sit amet,
+                                consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. </p>
+                        <div class="register-text">
+                            <p class="fade-effect" fade-direction="bottom" fade-time="1.1">Sed
+                                dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum
+                                tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class
+                                aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                                Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut
+                                rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem.
+                                Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellus.</p>
+                        </div>
+                        <button id="registerToggle" class="register-toggle-btn">
+                            <img class="img-fluid" src="assets/img/icon/down-arrow.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <section class="resident-filter">
+                <div class="container">
+                    <div class="row">
+                        <div class="filter-header mb-5" id="filter-header">
+                            <div class="col-12  mob-filter fade-effect" fade-direction="bottom" fade-time="1.4">
+                                <div class="d-flex gap-2 justify-content-end" style="position: relative;">
+                                    <button onclick="openSearch()" class="resident-search-btn"
+                                        type="submit">search</button>
+                                    <div class="dropdown">
+                                        <button class="btn filter-btn dropdown-toggle" type="button" id="statusDropdown"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Status
+                                        </button>
+                                        <ul class="dropdown-menu" aria-labelledby="statusDropdown">
+                                            <!-- <li><button class="dropdown-item" type="button" data-status="44">Ready To
+                                                    Move In </button></li> -->
+                                            <li><button class="dropdown-item" type="button"
+                                                    data-status="45">Ongoing</button></li>
+                                            <li>
+                                                <hr class="dropdown-divider">
+                                            </li>
+                                            <li><button class="dropdown-item" type="button" data-status="clear">Clear
+                                                </button></li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown">
+                                        <button class="btn filter-btn dropdown-toggle" type="button" id="configDropdown"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Configuration
+                                        </button>
+                                        <ul class="dropdown-menu" aria-labelledby="configDropdown">
+                                            <li><button class="dropdown-item" type="button" data-config="1">1
+                                                    BHK</button></li>
+                                            <li><button class="dropdown-item" type="button" data-config="2">2
+                                                    BHK</button></li>
+                                            <li><button class="dropdown-item" type="button" data-config="3">3
+                                                    BHK</button></li>
+                                            <li><button class="dropdown-item" type="button" data-config="4">4
+                                                    BHK</button></li>
+                                            <li>
+                                                <hr class="dropdown-divider">
+                                            </li>
+                                            <li><button class="dropdown-item" type="button" data-config="clear">Clear
+                                                    Filter</button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown">
+                                        <button class="btn filter-btn dropdown-toggle" type="button" id="budgetDropdown"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Budget
+                                        </button>
+                                        <ul class="dropdown-menu" aria-labelledby="budgetDropdown">
+                                            <li><button class="dropdown-item" type="button" data-budget="1">Under
+                                                    1Cr</button></li>
+                                            <li><button class="dropdown-item" type="button" data-budget="2">1-2
+                                                    Cr</button></li>
+                                            <li><button class="dropdown-item" type="button" data-budget="3">2-3
+                                                    Cr</button></li>
+                                            <li><button class="dropdown-item" type="button" data-budget="4">Above
+                                                    3Cr</button></li>
+                                            <li>
+                                                <hr class="dropdown-divider">
+                                            </li>
+                                            <li><button class="dropdown-item" type="button" data-budget="clear">Clear
+                                                    Filter</button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="dropdown">
+                                        <button class="btn filter-btn dropdown-toggle" type="button" id="typeDropdown"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Type
+                                        </button>
+                                        <ul class="dropdown-menu" aria-labelledby="typeDropdown">
+                                            <!-- <li><button class="dropdown-item" type="button"
+                                                    data-type="house">House</button></li> -->
+                                            <li><button class="dropdown-item" type="button"
+                                                    data-type="apartment">Apartment</button>
+                                            </li>
+                                            <li><button class="dropdown-item" type="button"
+                                                    data-type="villa">Villa</button></li>
+                                            <!-- <li><button class="dropdown-item" type="button"
+                                                    data-type="condo">Condo</button></li> -->
+                                            <li>
+                                                <hr class="dropdown-divider">
+                                            </li>
+                                            <li><button class="dropdown-item" type="button" data-type="clear">Clear
+                                                    Filter</button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- Remove Filter Button -->
+                                    <button class="btn filter-btn" id="removeFilterBtn" style="display: none;">
+                                        Remove Filter
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="activeFilters" class="ms-4"></div>
+                        <div class="row p-0 g-3" id="cardsContainer">
+                            <!-- Card 1 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.2" data-status="45" data-config="3" data-budget="2" data-type="apartment"
+                                data-title="Sustainable Development in Construction">
+
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Ongoing">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY LUMINA</h5>
+                                                <h6>On Hoas Road</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p> 615 Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> 79 Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                 <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://Ramkylumina.com" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.4" data-status="44" data-config="2" data-budget="1" data-type="house"
+                                data-title="Urban Growth and City Development">
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Upcoming">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY FORTUNA</h5>
+                                                <h6>Near ITPL, Whitefield</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p>### Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> ## Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://Ramkylumina.com" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.2" data-status="44" data-config="4" data-budget="3" data-type="villa"
+                                data-title="Renewable Energy Solutions">
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Upcoming">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY THANISANDRA</h5>
+                                                <h6>Off Thanisandra Road</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>3, 3.5 & 4 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p>#### Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> ## Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://codenameclubclass.com/" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 1 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.2" data-status="44" data-config="3" data-budget="2" data-type="apartment"
+                                data-title="Sustainable Development in Construction">
+
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Ongoing">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY LUMINA</h5>
+                                                <h6>On Hoas Road</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p> 615 Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> 79 Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+                                                    <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://Ramkylumina.com" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.4" data-status="44" data-config="2" data-budget="1" data-type="house"
+                                data-title="Urban Growth and City Development">
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Upcoming">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY FORTUNA</h5>
+                                                <h6>Near ITPL, Whitefield</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p>### Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> ## Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                 <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://Ramkylumina.com" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="col-12 col-md-4 col-lg-4 card-item fade-effect" fade-direction="bottom"
+                                fade-time="1.2" data-status="44" data-config="4" data-budget="3" data-type="villa"
+                                data-title="Renewable Energy Solutions">
+                                <div class="filter-card ">
+
+                                    <div class="filter-image">
+                                        <div class="card-ribbon" data-label="Upcoming">
+                                            <img class="img-fluid w-100" src="assets/img/card/resident/card01.webp"
+                                                alt="">
+
+                                            <div class="text-content">
+                                                <h5>RAMKY THANISANDRA</h5>
+                                                <h6>Off Thanisandra Road</h6>
+                                                <div class="details">
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Type:</h6>
+                                                            <p>Residential Apartments </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Configuration: </h6>
+                                                            <p>3, 3.5 & 4 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6> Unit Size: </h6>
+                                                            <p>#### Sq.ft Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-details">
+                                                            <h6>Price: </h6>
+                                                            <p> ## Lakh Onwards*</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                  <ul class="social-share">
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/facebook.svg" alt=""></a></li>
+                                                        <li><a href="#"> <img class="img-fluid" src="assets/img/icon/share/linkedin.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/instagram.svg" alt=""></a></li>
+                                                        <li><a href="#"><img class="img-fluid" src="assets/img/icon/share/youtube.svg" alt=""></a></li>
+                                                    </ul>
+                                                <button class="press-btn">Book a Site Visit </button>
+                                                <a href="https://codenameclubclass.com/" target="_blank"><button
+                                                        class="press-btn">View More</button></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="resi-faq">
+                <div class="container">
+                    <div class="heading">
+                        <h2>Frequently Asked Questions</h2>
+                    </div>
+                    <div class="row">
+
+                        <div class="accordion" id="apartmentAccordion">
+                            <!-- Item 1 - Expanded -->
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne">
+                                        What is the average price range for 2 BHK apartments for sale in Bangalore?
+                                        <span class="icon-svg plus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                        <span class="icon-svg minus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </h4>
+                                <div id="collapseOne" class="accordion-collapse collapse show"
+                                    data-bs-parent="#apartmentAccordion">
+                                    <div class="accordion-body">
+                                        The price range for 2 bhk apartments in bangalore varies significantly based on
+                                        location, amenities, and builder reputation. In emerging areas like
+                                        International Airport Road, prices start from ₹1.01 crores for well-designed
+                                        units spanning 1034 sq ft onwards. Premium locations in central Bangalore
+                                        command higher prices, typically ranging from ₹1.5 to ₹3 crores. Factors
+                                        influencing pricing include proximity to IT hubs, metro connectivity, school
+                                        districts, and available amenities like swimming pools and gymnasiums.
+                                        First-time homebuyers often find excellent value in 2 bhk flat sale bangalore
+                                        opportunities in developing corridors where future infrastructure projects
+                                        promise significant appreciation potential.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo">
+                                        What is the average price range for 2 BHK apartments for sale in Bangalore?
+                                        <span class="icon-svg plus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                        <span class="icon-svg minus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </h4>
+                                <div id="collapseTwo" class="accordion-collapse collapse"
+                                    data-bs-parent="#apartmentAccordion">
+                                    <div class="accordion-body">
+                                        The price range for 2 bhk apartments in bangalore varies significantly based on
+                                        location, amenities, and builder reputation.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 -->
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree">
+                                        What is the average price range for 2 BHK apartments for sale in Bangalore?
+                                        <span class="icon-svg plus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                        <span class="icon-svg minus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </h4>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#apartmentAccordion">
+                                    <div class="accordion-body">
+                                        The price range for 2 bhk apartments in bangalore varies significantly based on
+                                        location, amenities, and builder reputation.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 4 -->
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFour">
+                                        What is the average price range for 2 BHK apartments for sale in Bangalore?
+                                        <span class="icon-svg plus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                        <span class="icon-svg minus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </h4>
+                                <div id="collapseFour" class="accordion-collapse collapse"
+                                    data-bs-parent="#apartmentAccordion">
+                                    <div class="accordion-body">
+                                        The price range for 2 bhk apartments in bangalore varies significantly based on
+                                        location, amenities, and builder reputation.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 5 -->
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFive">
+                                        What is the average price range for 2 BHK apartments for sale in Bangalore?
+                                        <span class="icon-svg plus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                        <span class="icon-svg minus">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="#d4af85" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </h4>
+                                <div id="collapseFive" class="accordion-collapse collapse"
+                                    data-bs-parent="#apartmentAccordion">
+                                    <div class="accordion-body">
+                                        The price range for 2 bhk apartments in bangalore varies significantly based on
+                                        location, amenities, and builder reputation.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 6 -->
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="resident-visit" id="resident-book">
+                <div class="container">
+                    <div class="heading">
+                        <h2>Schedule a site visit</h2>
+                    </div>
+                    <div class="row justify-content-center">
+
+                        <form id="bookingForm">
+                            <div class="form-row mb-4">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" id="name" placeholder="Name" required>
+                                </div>
+                                <div class="form-group phone-group">
+                                    <div class="input-group mb-3" style="width: 100%;" width="100%">
+                                        <input type="tel" id="phone" dir="ltr" class="iti__tel-input form-control"
+                                            autocomplete="off" data-intl-tel-input-id="+91" placeholder="081234 56789">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mb-4">
+
+
+                                <div class="col-6">
+                                    <div class="form-group">
+                                        <input type="email" class="form-control" id="email" placeholder="Email"
+                                            required>
+                                    </div>
+
+                                </div>
+                                <div class="col-6">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <input type="date" class="form-control" id="date" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="time" class="form-control" id="time" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-center ">
+                                <div class="cus-nav">
+                                    <button type="submit" class="btn-submit btn-text">
+                                        <span>Submit</span>
+                                        <span>Submit</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </section>
+            <div class="whatsapp-container">
+                <a href="#" class="whatsapp-button" id="whatsappBtn">
+                    <div class="whatsapp-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.051 3.488" />
+                        </svg>
+                    </div>
+                </a>
+            </div>
+            <div class="search-overlay" id="searchOverlay">
+                <div class="search-container">
+                    <!-- <input type="text" class="search-input" placeholder="Search..." > -->
+                    <div class="row justify-content-center" id="searchInput">
+                        <div class="col-lg-12">
+                            <div class="property-search" id="propertySearchPanel">
+                                <button class="close-btn" onclick="closeSearch()">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                                <div class="row g-3 align-items-center">
+                                    <!-- Location Search -->
+                                    <div class="col-lg-3 col-md-6 position-relative">
+                                        <input style="background-color: #FCF8F1;" type="text" class="form-control"
+                                            id="locationSearch" placeholder="Search by City / Project"
+                                            autocomplete="off" onclick="toggleLocationDropdown()"
+                                            onkeyup="filterLocations()" onchange="toggleSubtext()">
+                                        <span class="property-subtext text-dark" style="left: 11%;">All Locations</span>
+                                        <span class="property-subicon"><i class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="locationDropdown">
+                                            <div class="location-item"
+                                                onclick="selectLocation('Lorem Heights (Central City)')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Lorem Heights (Central City)</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Downtown Plaza')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Downtown Plaza</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Riverside Towers')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Riverside Towers</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Sunset Gardens')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Sunset Gardens</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Property Type -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="propertyType"
+                                            placeholder="Property Type" readonly onclick="togglePropertyDropdown()"
+                                            onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="propertyDropdown">
+                                            <div class="location-item" onclick="selectProperty('Apartment')">
+                                                <span>Apartment</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('House')">
+                                                <span>House</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Villa')">
+                                                <span>Villa</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Condo')">
+                                                <span>Condo</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Townhouse')">
+                                                <span>Townhouse</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Bedrooms -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="bedrooms" placeholder="Bedrooms"
+                                            readonly onclick="toggleBedroomsDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="bedroomsDropdown">
+                                            <div class="location-item" onclick="selectBedrooms('1 Bedroom')">
+                                                <span>1 Bedroom</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('2 Bedrooms')">
+                                                <span>2 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('3 Bedrooms')">
+                                                <span>3 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('4 Bedrooms')">
+                                                <span>4 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('5+ Bedrooms')">
+                                                <span>5+ Bedrooms</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Price Range -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="priceRange" placeholder="Price"
+                                            readonly onclick="togglePriceDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="priceDropdown">
+                                            <div class="location-item" onclick="selectPrice('Under 1Cr')">
+                                                <span>Under 1Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('2Cr')">
+                                                <span>2Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('3Cr')">
+                                                <span>3Cr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Search Button -->
+                                    <div class="col-lg-3 col-md-12">
+                                        <button class="btn btn-search w-100" onclick="searchProperties()">
+                                            <i class="fas fa-search me-2"></i>
+                                            Show All Results
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Toggle Button -->
+            <div class="multi-adv">
+                <div class="container">
+                    <div class="text-center">
+                        <button id="footerToggle" class="ft-toggle-btn">
+                            <img class="img-fluid" src="assets/img/icon/down-arrow.svg" alt="">
+                        </button>
+                        <div class="mul-ft-text">
+                            <p class="fw-bold fade-effect" fade-direction="bottom" fade-time="1.1">Gated Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Gated Community in
+                                Bangalore | Gated Community in Hosa Road, Bangalore | Gated Community in Electronic
+                                City, Bangalore | Gated Community in Sarjapur Road, Bangalore | Gated Community in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Luxury
+                                Apartments:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Luxury Apartments in
+                                Bangalore | Luxury Apartments in Hosa Road, Bangalore | Luxury Apartments in Electronic
+                                City, Bangalore | Luxury Apartments in Sarjapur Road, Bangalore | Luxury Apartments in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Real Estate
+                                Developer:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Real Estate Developer
+                                in Bangalore | Real Estate Developer in Hosa Road, Bangalore | Real Estate Developer in
+                                Electronic City, Bangalore | Real Estate Developer in Sarjapur Road, Bangalore | Real
+                                Estate Developer in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Properties
+                                in Bangalore | Residential Properties in Hosa Road, Bangalore | Residential Properties
+                                in Electronic City, Bangalore | Residential Properties in Sarjapur Road, Bangalore |
+                                Residential Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Projects:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Projects in
+                                Bangalore | Residential Projects in Hosa Road, Bangalore | Residential Projects in
+                                Electronic City, Bangalore | Residential Projects in Sarjapur Road, Bangalore |
+                                Residential Projects in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Premium
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Premium Properties in
+                                Bangalore | Premium Properties in Hosa Road, Bangalore | Premium Properties in
+                                Electronic City, Bangalore | Premium Properties in Sarjapur Road, Bangalore | Premium
+                                Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Community
+                                in Bangalore | Residential Community in Hosa Road, Bangalore | Residential Community in
+                                Electronic City, Bangalore | Residential Community in Sarjapur Road, Bangalore |
+                                Residential Community in Koramangala, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="ft-main">
+                <div class="ft-container">
+                    <div class="row">
+                        <!-- Contact Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Contact Us</h6>
+                                <div class="ft-contact-info">
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-map-marker-alt ft-contact-icon"></i>
+                                        <div class="ft-contact-text">
+                                            Ramky House: 2JHM+3RQ, Service Rd, <br> Chelekare,Kalyan Nagar,<br>
+                                            Bengaluru, Karnataka 560043
+                                        </div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-phone ft-contact-icon"></i>
+                                        <div class="ft-contact-text">+91 8008791100</div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-envelope ft-contact-icon"></i>
+                                        <div class="ft-contact-text">common.digital@multigen.in</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Work With Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Work With Us</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Enquire</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Schedule A Site Visit</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Our Story Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Our Story</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">About Us</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Sustainability</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Design</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Projects Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Projects</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Residential</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Commercial</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Media Center Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Media Center</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">In The News</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Press Release</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Media Gallery</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Investor Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Investor Section</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Financials</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Investor Information</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Governance & Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Compliances</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">CSR</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Social Media Section -->
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="ft-social-section">
+                                <div class="ft-social-title" data-splitting data-onovo-scroll>FOLLOW US ON</div>
+                                <div class="ft-social-links">
+                                    <a href="https://www.facebook.com/profile.php?id=61577350798417" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-facebook-f ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/multigen-india/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-linkedin ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/multigenindia/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-instagram ft-social-icon"></i>
+                                    </a>
+                                    <a href="#" class="ft-social-link">
+                                        <i class="fab fa-youtube ft-social-icon"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="copy-right" data-splitting data-onovo-scroll>
+                <a href="">Privacy Policy</a>|
+                <a href="">Terms of Use</a>|
+                <a href="">© 2025 MultiGen. All rights reserved.</a>
+            </div>
+            <!-- back to top -->
+            <div class="back-to-top">
+                <a href="#">
+                    <div class="back-toop-tooltip"><span>Back To Top</span></div>
+                    <img width="30px" class="img-fluid" src="assets/img/icon/scroll.svg" alt="">
+                </a>
+            </div>
+            <!-- Bootstrap JS -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script src="assets/js/main.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollSmoother.min.js"></script>
+            <script src="assets/js/counter.js"></script>
+            <script src="assets/js/sout.js"></script>
+            <script src="assets/js/splitting.js"></script>
+            <script src="assets/js/fade.js"></script>
+            <script src="assets/js/text-ani.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/js/intlTelInput.min.js"></script>
+            <script>
+                const input = document.querySelector("#phone");
+                window.intlTelInput(input, {
+                    initialCountry: "in", // Set India as the initial country
+                    preferredCountries: ["in", "us", "gb"], // India will appear at the top
+                    onlyCountries: ["in", "us", "gb", "au", "ca", "de", "fr", "jp", "sg",
+                        "ae"
+                    ], // Include India and other common countries
+                    separateDialCode: true, // Shows the dial code separately (e.g., +91)
+                    showFlags: true, // Ensure flags are shown
+                    autoPlaceholder: "aggressive", // Show country-specific placeholder
+                    formatOnDisplay: true, // Format the number as you type
+                    geoIpLookup: callback => {
+                        fetch("https://ipapi.co/json")
+                            .then(res => res.json())
+                            .then(data => callback(data.country_code))
+                            .catch(() => callback("in")); // Fallback to India instead of US
+                    },
+                    loadUtils: () => import("/intl-tel-input/js/utils.js?1757425287804"),
+                });
+            </script>
+            <script>
+                gsap.registerPlugin(ScrollTrigger);
+
+
+
+                let masks = document.querySelectorAll('.mask');
+
+                masks.forEach(mask => {
+                    let image = mask.querySelector('img');
+
+                    let tl = gsap.timeline({
+                        scrollTrigger: {
+                            trigger: mask,
+                            toggleActions: "restart none none reset"
+                        }
+                    });
+
+                    tl.set(mask, {
+                        autoAlpha: 1
+                    });
+
+                    tl.from(mask, 1.5, {
+                        xPercent: -100,
+                        ease: Power2.out
+                    });
+                    tl.from(image, 1.5, {
+                        xPercent: 100,
+                        scale: 1.3,
+                        delay: -1.5,
+                        ease: Power2.out
+                    });
+                })
+            </script>
+</body>
+
+</html>

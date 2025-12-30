@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiGen</title>
+    <link rel="shortcut icon" href="assets/img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/logo-animation.css">
+    <link rel="preload" href="assets/fonts/RadingRegular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Bold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Medium.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/Urbanist-SemiBold.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/css/intlTelInput.css">
+</head>
+
+<body>
+    <div class="wrapper" id="scrollsmoother-container">
+        <main>
+            <header>
+                <!-- Preloader -->
+                <div class="preloader d-flex justify-content-center" id="preloader">
+                    <!-- Image Container -->
+                    <div class="image-container">
+                        <img width="300px" class=" puff-in-center " src="assets/img/logo/logo.png">
+                    </div>
+                </div>
+                <!-- Navigation Header -->
+                <nav class="navbar navbar-expand-lg " id="mainNavbar">
+                    <div class="container">
+                        <!-- Left: Hamburger Menu -->
+                        <button class="hamburger-btn " id="menuToggle">
+                            <img width="20px" src="assets/img/menu_open.svg" alt="" class="fade-effect"
+                                fade-direction="bottom" fade-time="1.2">
+                            <span class="ms-2 text-white" data-splitting data-onovo-scroll>Menu</span>
+                        </button>
+                        <!-- Center: Logo -->
+                        <a class="navbar-brand mx-auto fade-effect" fade-direction="bottom" fade-time="1.2" href="#"
+                            id="logo">
+                            <img class="img-fluid white-triangle" width="180px" src="assets/img/logo/logo.png" alt="">
+                            <img class="img-fluid white-logo" width="90px" src="assets/img/logo/white.png" alt="">
+                        </a>
+                        <!-- Right: Book a Call -->
+                        <div class="d-flex align-items-center gap-2 cus-nav">
+                            <a href="tel:+1234567890" class="book-btn btn-text">
+                                <span> Book A Call</span>
+                                <span> Book A Call</span>
+                            </a>
+                            <img class="search-ico" src="assets/img/icon/search.svg" onclick="openSearch()" alt="">
+                        </div>
+                    </div>
+                </nav>
+                <!-- Left Slide Menu -->
+                <div class="slide-menu" id="menuModal">
+                    <div class="slide-menu-content">
+                        <div class="slide-menu-header">
+                            <h4 class="slide-menu-title">Menu</h4>
+                            <button class="menu-close" id="menuClose">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="slide-menu-body">
+                            <ul class="menu-items">
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#home">
+                                        <i class="fas fa-home"></i>
+                                        Home
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#about">
+                                        <i class="fas fa-info-circle"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#services">
+                                        <i class="fa-solid fa-users"></i>
+                                        Leadership
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#portfolio">
+                                        <i class="fas fa-building"></i>
+                                        Aura Clubhouse
+                                    </a>
+                                </li>
+                                <li class="fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <a href="#blog">
+                                        <i class="fas fa-envelope"></i>
+                                        Contact Us
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="slide-menu-footer">
+                            <div class="contact-info">
+                                <p><i class="fas fa-phone"></i> +91 8008791100</p>
+                                <p><i class="fas fa-envelope"></i>common.digital@multigen.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Overlay -->
+                <div class="menu-overlay" id="menuOverlay"></div>
+            </header>
+            <!-- Hero Section -->
+            <section class="hero" data-bg="url('assets/img/banner/home-banner.webp')" id="banner-pin">
+                <div class="heading align-content-center">
+                    <h1 data-splitting data-onovo-scroll> Crafted For Generations
+                    </h1>
+                    <p data-splitting data-onovo-scroll>Your Trusted Real Estate Developer Creating Timeless Residential
+                        Properties</p>
+                </div>
+                <div class="home-explore-ani">
+                    <a href="#ex-down">
+                        <img class="rotate-linear" src="assets/img/icon/explore.svg" alt=""></a>
+                </div>
+            </section>
+            <section class="legacy-build " id="ex-down">
+                <div class="container  bg-light pin-effect">
+                    <div class="heading ">
+                        <h2>A Legacy Built on Trust</h2>
+                    </div>
+                    <div class="legacy-counter ">
+                        <div class="row">
+                            <div class="col-md-7 ">
+                                <p class="fw-bold" data-splitting data-onovo-scroll>A Legacy Built on Trust and Real
+                                    Estate Excellence.
+                                </p>
+                                <p data-splitting data-onovo-scroll>Multigen reshapes skylines with grand facades,
+                                    vibrant residential communities, and trust honed over decades—backed by the
+                                    legacy and global strength of the Ramky Group, an award-winning real
+                                    estate developer known for world-class property development and
+                                    residential projects.
+                                </p>
+                                <p data-splitting data-onovo-scroll>Footprint: 8 Nations | 23 Indian States | 40,000+
+                                    Employees | INR 10,000+ Cr TurnoverOrigins & Intent
+                                </p>
+                                <p data-splitting data-onovo-scroll>Bangalore’s promise, completed. Born from the
+                                    conviction that the city deserves more, Multigen, a real estate company,
+                                    brings tomorrow’s builds—gleaming, lively, and enduring luxury apartments in
+                                    gated communities that set a new standard.
+                                </p>
+                                <p data-splitting data-onovo-scroll>Legacy: Rooted in Ramky Group’s institutional
+                                    strength, Multigen continues a tradition of trust as a pioneering property
+                                    developer committed to delivering exceptional residential properties
+                                    in India and abroad: Presence: USA, Singapore, Saudi Arabia, UAE, Vietnam, China,
+                                    Gabon, West Africa,Peru.
+                                </p>
+                                <div class="cus-nav">
+                                    <button class="main-button mt-4 btn-text  fade-effect" fade-direction="bottom"
+                                        fade-time="1.2">
+                                        <span>SEE DETAILS</span>
+                                        <span>SEE DETAILS</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-5" style="position: relative;">
+                                <div class="vertical-separator"></div>
+                                <div class="stats-container">
+                                    <div class="stat-item">
+                                        <div class="stat-number" data-target="3">1+</div>
+                                        <p class="stat-label">Decades of Experience</p>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-number" data-target="1">0+</div>
+                                        <p class="stat-label">Cr. Sq. Ft. Developed</p>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-number" data-target="500">0+</div>
+                                        <p class="stat-label">Project Locations</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="featured ">
+                <!-- Dynamic background overlay -->
+                <h2 class="featured-title">Featured Projects</h2>
+                <div class="background-overlay" id="backgroundOverlay"></div>
+                <div class="container">
+                    <!-- Main project slider -->
+                    <div class="swiper projectSwiper">
+                        <div class="swiper-wrapper">
+                            <!-- Project Card 1 -->
+                            <div class="swiper-slide" data-bg="./assets/img/banner/home/slider-bg01.webp">
+                                <div class="project-card fade-effect" fade-direction="left" fade-time="1.2">
+                                    <div class="row g-0">
+                                        <div class="col-md-6">
+                                            <div class="project-images">
+                                                <div class="project-tag">Upcoming Project</div>
+                                                <div class="project-image-display">
+                                                    <img class="img-fluid" src="assets/img/banner/home/slide01.webp"
+                                                        alt="Project View 1">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="project-details">
+                                                <div class="project-badges">
+                                                    <button class="badge-ramky">PROJECT <b>RAMKY</b> </button>
+                                                    <button class="badge-ramky"><b>RAMKY</b></button>
+                                                </div>
+                                                <h3>Premium Projects with Luxury Apartments</h3>
+                                                <p class="project-location"> in Hosa Road, Bangalore
+                                                </p>
+                                                <div class="project-specs">
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon01.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Project Type :</h6>
+                                                            <p>Apartment</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon04.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Bedrooms :</h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon02.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Development Size :</h6>
+                                                            <p>7 Acres</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon03.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Total Units :</h6>
+                                                            <p>725 Units</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="cta-section">
+                                                    <a href="https://ramkylumina.com/" target="_blank"><button
+                                                            class="price-btn">79 Lakh Onwards*</button></a>
+                                                    <button class="call-btn">
+                                                        <img class="img-fluid"
+                                                            src="assets/img/icon/feature-icon/call.svg" alt="">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project Card 2 -->
+                            <div class="swiper-slide" data-bg="./assets/img/banner/home/slider-bg01.webp">
+                                <div class="project-card fade-effect" fade-direction="left" fade-time="1.2">
+                                    <div class="row g-0">
+                                        <div class="col-md-6">
+                                            <div class="project-images">
+                                                <div class="project-tag">Upcoming Project</div>
+                                                <div class="project-image-display">
+                                                    <img class="img-fluid" src="assets/img/banner/home/slide01.webp"
+                                                        alt="Project View 1">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="project-details">
+                                                <div class="project-badges">
+                                                    <button class="badge-ramky">PROJECT <b>RAMKY</b> </button>
+                                                    <button class="badge-ramky"><b>RAMKY</b></button>
+                                                </div>
+                                                <h3>Premium Projects with Luxury Apartments</h3>
+                                                <p class="project-location"> in Hosa Road, Bangalore
+                                                </p>
+                                                <div class="project-specs">
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon01.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Project Type :</h6>
+                                                            <p>Apartment</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon04.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Bedrooms :</h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon02.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Development Size :</h6>
+                                                            <p>7 Acres</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon03.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Total Units :</h6>
+                                                            <p>725 Units</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="cta-section">
+                                                    <a href="https://ramkylumina.com/" target="_blank"><button
+                                                            class="price-btn">79 Lakh Onwards*</button></a>
+                                                    <button class="call-btn">
+                                                        <img class="img-fluid"
+                                                            src="assets/img/icon/feature-icon/call.svg" alt="">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project Card 3 -->
+                            <div class="swiper-slide" data-bg="./assets/img/banner/home/slider-bg01.webp">
+                                <div class="project-card fade-effect" fade-direction="left" fade-time="1.2">
+                                    <div class="row g-0">
+                                        <div class="col-md-6">
+                                            <div class="project-images">
+                                                <div class="project-tag">Upcoming Project</div>
+                                                <div class="project-image-display">
+                                                    <img class="img-fluid" src="assets/img/banner/home/slide01.webp"
+                                                        alt="Project View 1">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="project-details">
+                                                <div class="project-badges">
+                                                    <button class="badge-ramky">PROJECT <b>RAMKY</b> </button>
+                                                    <button class="badge-ramky"><b>RAMKY</b></button>
+                                                </div>
+                                                <h3>Premium Projects with Luxury Apartments</h3>
+                                                <p class="project-location"> in Hosa Road, Bangalore
+                                                </p>
+                                                <div class="project-specs">
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon01.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Project Type :</h6>
+                                                            <p>Apartment</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon04.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Bedrooms :</h6>
+                                                            <p>1, 2 & 3 BHK</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon02.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Development Size :</h6>
+                                                            <p>7 Acres</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="spec-item">
+                                                        <div class="spec-icon">
+                                                            <img class="img-fluid"
+                                                                src="assets/img/icon/feature-icon/icon03.svg" alt="">
+                                                        </div>
+                                                        <div class="spec-details">
+                                                            <h6>Total Units :</h6>
+                                                            <p>725 Units</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="cta-section">
+                                                    <a href="https://ramkylumina.com/" target="_blank"><button
+                                                            class="price-btn">79 Lakh Onwards*</button></a>
+                                                    <button class="call-btn">
+                                                        <img class="img-fluid"
+                                                            src="assets/img/icon/feature-icon/call.svg" alt="">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Navigation buttons -->
+                    <div class="feature-custom">
+                        <div class="swiper-button-next"><img class="img-fluid"
+                                src="assets/img/icon/feature-icon/arrow_next.svg" alt=""></div>
+                        <div class="swiper-button-prev"><img class="img-fluid"
+                                src="assets/img/icon/feature-icon/arrow_back.svg" alt=""></div>
+                    </div>
+                </div>
+            </section>
+            <section class="club-banner" data-bg="url('assets/img/banner/club-banner.webp')">
+                <div class="container d-flex justify-content-center">
+
+
+                    <div class="col-md-3"></div>
+                    <div class="col-md-6 d-flex justify-content-center">
+                        <h2 class="fade-effect" fade-direction="bottom" fade-time="1">AURA CLUBHOUSE by Multigen </h2>
+                        <div class="heartbeat fade-effect" fade-direction="bottom" fade-time="1.2">
+                            <p class="fade-effect" fade-direction="bottom" fade-time="1.3">The Heartbeat of Vibrant
+                                Living </p>
+                            <button class="heart-btn" type="button">experience now</button>
+                        </div>
+                    </div>
+                    <div class="col-md-3"></div>
+
+
+                </div>
+            </section>
+            <section class="press-release cus-nav d-none">
+                <div class="heading fade-effect" fade-direction="bottom" fade-time="1.2">
+                    <h2>Press Release</h2>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="building-card fade-effect" fade-direction="bottom" fade-time="1">
+                                <div class="building-image" data-bg="url('assets/img/card/press/card01.webp')">
+                                    <div class="overlay"></div>
+                                    <div class="info-icon">
+                                        <img class="img-fluid" src="assets/img/icon/press/right-arrow.svg" alt="">
+                                    </div>
+                                    <div class="text-content">
+                                        <p><b>Press-release : </b>July 12, 2024</p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="building-card fade-effect" fade-direction="bottom" fade-time="1.2">
+                                <div class="building-image" data-bg="url('assets/img/card/press/card02.webp')">
+                                    <div class="overlay"></div>
+                                    <div class="info-icon ">
+                                        <img class="img-fluid" src="assets/img/icon/press/right-arrow.svg" alt="">
+                                    </div>
+                                    <div class="text-content">
+                                        <p><b>Press-release : </b>July 12, 2024</p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="building-card fade-effect" fade-direction="bottom" fade-time="1.4">
+                                <div class="building-image" data-bg="url('assets/img/card/press/card03.webp')">
+                                    <div class="overlay"></div>
+                                    <div class="info-icon">
+                                        <img class="img-fluid" src="assets/img/icon/press/right-arrow.svg" alt="">
+                                    </div>
+                                    <div class="text-content">
+                                        <p><b>Press-release : </b>July 12, 2024</p>
+                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-center mt-5">
+                            <button class="explore-btn btn-text">
+                                <span>explore</span>
+                                <span>explore</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="home-award">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4 d-flex justify-content-between flex-column">
+                            <div class="heading">
+                                <h1 data-splitting data-onovo-scroll>Award <br> Recognition <br> of Excellence</h1>
+                            </div>
+                            <div class="year-details">
+                                <h2 data-splitting data-onovo-scroll>2025</h2>
+                                <p data-splitting data-onovo-scroll>Neo-Classical Lifestyle Project of the Year at the
+                                    Times Business Awards – An Award-Winning Achievement by the Best Developer
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <img class="img-fluid fade-effect" fade-direction="bottom" fade-time="1.2"
+                                src="assets/img/banner/award.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="testimonial cus-nav ">
+                <div class="container">
+                    <div class="heading fade-effect" fade-direction="bottom" fade-time="1.2">
+                        <h2>Testimonials</h2>
+                    </div>
+                    <div class="d-none d-md-block">
+
+
+                        <div class="row ">
+                            <div class="col-md-4">
+                                <div class="image-card fade-effect" fade-direction="bottom" fade-time="1">
+                                    <div class="card-image">
+                                        <img class="img-fluid" src="assets/img/card/testimonial/testi01.webp"
+                                            alt="Priya Rao Project">
+                                        <div class="play-button"
+                                            onclick="openVideoModal('https://www.youtube.com/embed/AohJOuiZ7qE?si=9uTX27mT5XcTpNTv')">
+                                            <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="project-author">Mr.Murli & Family</p>
+                                        <div class="overlay-content">
+                                            <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                consectetur
+                                                adipiscing elit. Integer aliquet, est a pretium egestas, mauris magna
+                                                congue
+                                                purus</p>
+                                            <a href="#" class="read-more-btn d-none">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="image-card fade-effect" fade-direction="bottom" fade-time="1.2">
+                                    <div class="card-image">
+                                        <img class="img-fluid" src="assets/img/card/testimonial/testi02.webp"
+                                            alt="Priya Rao Project">
+                                        <div class="play-button"
+                                            onclick="openVideoModal('https://www.youtube.com/embed/edv30aLIHmU?si=ZhYDoUuh8lLq10rR')">
+                                            <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="project-author">Mr. Negendra Sheshamruta & Family</p>
+                                        <div class="overlay-content">
+                                            <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                consectetur
+                                                adipiscing elit. Integer aliquet, est a pretium egestas, mauris magna
+                                                congue
+                                                purus</p>
+                                            <a href="#" class="read-more-btn d-none">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="image-card fade-effect" fade-direction="bottom" fade-time="1.4">
+                                    <div class="card-image">
+                                        <img class="img-fluid" src="assets/img/card/testimonial/testi03.webp"
+                                            alt="Priya Rao Project">
+                                        <div class="play-button"
+                                            onclick="openVideoModal('https://www.youtube.com/embed/oL6ELKom8B4?si=OBjb6TrAqmGnSS8J')">
+                                            <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="project-author">Mr. Y.L Prasad & Family</p>
+                                        <div class="overlay-content">
+                                            <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                consectetur
+                                                adipiscing elit. Integer aliquet, est a pretium egestas, mauris magna
+                                                congue
+                                                purus</p>
+                                            <a href="#" class="read-more-btn d-none">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="d-md-none d-sm-block">
+                        <div class="row ">
+                            <!-- Swiper -->
+                            <div class="swiper mobSwiper">
+                                <div class="swiper-wrapper">
+                                    <!-- Slide 1 -->
+                                    <div class="swiper-slide">
+                                        <div class="image-card fade-effect" fade-direction="bottom" fade-time="1">
+                                            <div class="card-image">
+                                                <img class="img-fluid" src="assets/img/card/testimonial/testi01.webp"
+                                                    alt="Priya Rao Project">
+                                                <div class="play-button"
+                                                    onclick="openVideoModal('https://www.youtube.com/embed/AohJOuiZ7qE?si=9uTX27mT5XcTpNTv')">
+                                                    <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                                </div>
+                                            </div>
+                                            <div class="card-content">
+                                                <p class="project-author">Mr.Murli & Family</p>
+                                                <div class="overlay-content">
+                                                    <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                        consectetur
+                                                        adipiscing elit. Integer aliquet, est a pretium egestas, mauris
+                                                        magna
+                                                        congue
+                                                        purus</p>
+                                                    <a href="#" class="read-more-btn d-none">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Slide 2 -->
+                                    <div class="swiper-slide">
+                                        <div class="image-card fade-effect" fade-direction="bottom" fade-time="1.2">
+                                            <div class="card-image">
+                                                <img class="img-fluid" src="assets/img/card/testimonial/testi02.webp"
+                                                    alt="Priya Rao Project">
+                                                <div class="play-button"
+                                                    onclick="openVideoModal('https://www.youtube.com/embed/edv30aLIHmU?si=ZhYDoUuh8lLq10rR')">
+                                                    <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                                </div>
+                                            </div>
+                                            <div class="card-content">
+                                                <p class="project-author">Mr. Negendra Sheshamruta & Family</p>
+                                                <div class="overlay-content">
+                                                    <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                        consectetur
+                                                        adipiscing elit. Integer aliquet, est a pretium egestas, mauris
+                                                        magna
+                                                        congue
+                                                        purus</p>
+                                                    <a href="#" class="read-more-btn d-none">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Slide 3 -->
+                                    <div class="swiper-slide">
+                                        <div class="image-card fade-effect" fade-direction="bottom" fade-time="1.4">
+                                            <div class="card-image">
+                                                <img class="img-fluid" src="assets/img/card/testimonial/testi03.webp"
+                                                    alt="Priya Rao Project">
+                                                <div class="play-button"
+                                                    onclick="openVideoModal('https://www.youtube.com/embed/oL6ELKom8B4?si=OBjb6TrAqmGnSS8J')">
+                                                    <img class="img-fluid" src="assets/img/icon/video-play.svg" alt="">
+                                                </div>
+                                            </div>
+                                            <div class="card-content">
+                                                <p class="project-author">Mr. Y.L Prasad & Family</p>
+                                                <div class="overlay-content">
+                                                    <p class="overlay-description d-none">Lorem ipsum dolor sit amet,
+                                                        consectetur
+                                                        adipiscing elit. Integer aliquet, est a pretium egestas, mauris
+                                                        magna
+                                                        congue
+                                                        purus</p>
+                                                    <a href="#" class="read-more-btn d-none">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center mt-3 fade-effect" fade-direction="bottom" fade-time="1.5">
+                        <button class="view-btn btn-text">
+                            <span>view all</span>
+                            <span>view all</span> </button>
+                    </div>
+                </div>
+            </section>
+            <section class=" d-md-none d-sm-block">
+
+            </section>
+            <section class="home-blogs d-none">
+                <div class="container">
+                    <div class="heading fade-effect" fade-direction="bottom" fade-time="1.2">
+                        <h2>Blogs</h2>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4 fade-effect" fade-direction="bottom" fade-time="1"
+                            style="position: relative;">
+                            <img class="img-fluid" src="assets/img/card/blogs/card01.webp" alt="">
+                            <div class="home-card-details">
+                                <div class="home-blog-details">
+                                    <h5 data-splitting data-onovo-scroll>Lorem Ipsum Dolor Sit Amet in Real Estate?</h5>
+                                    <p data-splitting data-onovo-scroll>Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed vitae justo ac risus
+                                        bibendum tristique.</p>
+                                </div>
+                                <div class="home-blog-date">
+                                    <p data-splitting data-onovo-scroll>Aug 08 | Ramky</p>
+                                    <p data-splitting data-onovo-scroll>Read More</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 fade-effect" fade-direction="bottom" fade-time="1.2"
+                            style="position: relative;">
+                            <img class="img-fluid" src="assets/img/card/blogs/card02.webp" alt="">
+                            <div class="home-card-details">
+                                <div class="home-blog-details">
+                                    <h5 data-splitting data-onovo-scroll>Lorem Ipsum Dolor Sit Amet in Real Estate?</h5>
+                                    <p data-splitting data-onovo-scroll>Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed vitae justo ac risus
+                                        bibendum tristique.</p>
+                                </div>
+                                <div class="home-blog-date">
+                                    <p data-splitting data-onovo-scroll>Aug 08 | Ramky</p>
+                                    <p data-splitting data-onovo-scroll>Read More</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 fade-effect" fade-direction="bottom" fade-time="1.4"
+                            style="position: relative;">
+                            <img class="img-fluid" src="assets/img/card/blogs/card03.webp" alt="">
+                            <div class="home-card-details">
+                                <div class="home-blog-details">
+                                    <h5 data-splitting data-onovo-scroll>Lorem Ipsum Dolor Sit Amet in Real Estate?</h5>
+                                    <p data-splitting data-onovo-scroll>Lorem ipsum dolor sit amet, consectetur
+                                        adipiscing elit. Sed vitae justo ac risus
+                                        bibendum tristique.</p>
+                                </div>
+                                <div class="home-blog-date">
+                                    <p data-splitting data-onovo-scroll>Aug 08 | Ramky</p>
+                                    <p data-splitting data-onovo-scroll>Read More</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="resi-properties">
+                <div class="container">
+                    <div class="heading fade-effect" fade-direction="bottom" fade-time="1.4">
+                        <h2>Residential Properties</h2>
+                    </div>
+                    <div class="row">
+                        <!-- Swiper -->
+                        <div class="swiper propertySwiper">
+                            <div class="swiper-wrapper">
+                                <!-- Slide 1 -->
+                                <div class="swiper-slide">
+                                    <div class="property-card">
+                                        <!-- Property Image -->
+                                        <div class="building-bg">
+                                            <div class="project-tag">Upcoming Project</div>
+                                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                                alt="Lorem Ipsum Heights Building" class="property-image">
+                                        </div>
+                                        <!-- Property Content -->
+                                        <div class="property-content">
+                                            <!-- Title and Location -->
+                                            <h4 class="property-title" data-splitting data-onovo-scroll>RAMKY FORTUNA
+                                            </h4>
+                                            <p class="property-location" data-splitting data-onovo-scroll>Near ITPL,
+                                                Whitefield</p>
+                                            <!-- Property Details -->
+                                            <div class="property-details">
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Residential
+                                                    Apartments:</div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>1,2 & 3BHK
+                                                </div>
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Unit Size:
+                                                </div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>1250 – 2200
+                                                    Sq ft Onwards*</div>
+                                            </div>
+                                            <!-- Price and CTA -->
+                                            <div class="price-section">
+                                                <div class="price" data-splitting data-onovo-scroll>
+                                                    <span class="rupee-symbol">₹</span> 1.25 Cr
+                                                </div>
+                                                <a href="#" class="view-details-btn">VIEW DETAILS</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Slide 2 -->
+                                <div class="swiper-slide">
+                                    <div class="property-card">
+                                        <div class="building-bg">
+                                            <div class="project-tag">Upcoming Project</div>
+                                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                                alt="Skyline Residency Building" class="property-image">
+                                        </div>
+                                        <div class="property-content">
+                                            <h4 class="property-title" data-splitting data-onovo-scroll>RAMKY <span
+                                                    class="low">Codename Hennur</span> </h4>
+                                            <p class="property-location" data-splitting data-onovo-scroll> Off Hennur
+                                                Road</p>
+                                            <div class="property-details">
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Residential
+                                                    Apartments:</div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>3 & 4 BHK
+                                                </div>
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Unit Size:
+                                                </div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>800 – 1800 Sq
+                                                    ft Onwards*</div>
+                                            </div>
+                                            <div class="price-section">
+                                                <div class="price" data-splitting data-onovo-scroll>
+                                                    <span class="rupee-symbol">₹</span> 95 L
+                                                </div>
+                                                <a href="#" class="view-details-btn">VIEW DETAILS</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Slide 3 -->
+                                <div class="swiper-slide">
+                                    <div class="property-card">
+                                        <div class="building-bg">
+                                            <div class="project-tag">Upcoming Project</div>
+                                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                                alt="Golden Gate Towers Building" class="property-image">
+                                        </div>
+                                        <div class="property-content">
+                                            <h4 class="property-title" data-splitting data-onovo-scroll>RAMKY <span
+                                                    class="low">Codename Thanisandra</span></h4>
+                                            <p class="property-location" data-splitting data-onovo-scroll>Thanisandra,
+                                                Bengaluru</p>
+                                            <div class="property-details">
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Residential
+                                                    Apartments:</div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>3 & 4 BHK
+                                                </div>
+                                                <div class="detail-label" data-splitting data-onovo-scroll>Unit Size:
+                                                </div>
+                                                <div class="detail-value" data-splitting data-onovo-scroll>1800 – 2800
+                                                    Sq ft Onwards*</div>
+                                            </div>
+                                            <div class="price-section">
+                                                <div class="price" data-splitting data-onovo-scroll>
+                                                    <span class="rupee-symbol">₹</span> 1.75 Cr
+                                                </div>
+                                                <a href="#" class="view-details-btn">VIEW DETAILS</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Slide 4 -->
+                                <div class="swiper-slide">
+                                    <div class="property-card">
+                                        <div class="building-bg">
+                                            <div class="project-tag">Upcoming Project</div>
+                                            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                                alt="Metropolitan Plaza Building" class="property-image">
+                                        </div>
+                                        <div class="property-content">
+                                            <h4 class="property-title">Lorem Ipsum Heights</h4>
+                                            <p class="property-location">Thanisandra, Bengaluru</p>
+                                            <div class="property-details">
+                                                <div class="detail-label">Residential Apartments:</div>
+                                                <div class="detail-value">2 & 3 BHK</div>
+                                                <div class="detail-label">Unit Size:</div>
+                                                <div class="detail-value">1100 – 1900 Sq ft Onwards*</div>
+                                            </div>
+                                            <div class="price-section">
+                                                <div class="price">
+                                                    <span class="rupee-symbol">₹</span> 1.45 Cr
+                                                </div>
+                                                <a href="#" class="view-details-btn">VIEW DETAILS</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Navigation arrows -->
+                            <div class="resi-project-nav">
+                                <div class="swiper-button-next"><img class="img-fluid"
+                                        src="assets/img/icon/feature-icon/arrow_next-blue.svg" alt=""></div>
+                                <div class="swiper-button-prev"><img class="img-fluid"
+                                        src="assets/img/icon/feature-icon/arrow_back-blue.svg" alt=""></div>
+                            </div>
+                            <!-- Pagination -->
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="get-touch">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6  align-content-center">
+                            <h1 data-splitting data-onovo-scroll>Ready to find your <br> dream home?</h1>
+                            <p data-splitting data-onovo-scroll> Let’s make it happen—your journey starts here. Enquire
+                                now.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-container">
+                                <h2 class="form-title">Get in Touch</h2>
+                                <form>
+                                    <div class="mb-4">
+                                        <input type="text" class="form-control" placeholder="Name" required>
+                                    </div>
+                                    <div class="input-group mb-4" style="width: 100%;" width="100%">
+                                        <input type="tel" id="phone" dir="ltr" class="iti__tel-input form-control"
+                                            autocomplete="off" data-intl-tel-input-id="+91" placeholder="081234 56789">
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <input type="email" class="form-control" placeholder="Email" required>
+                                        </div>
+                                        <div class="col-6">
+                                            <input type="text" class="form-control" placeholder="City" required>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 position-relative">
+                                        <select class="form-control" id="enquiryType">
+                                            <option value="" disabled selected>Your Enquiry</option>
+                                            <option value="Job Enquiry">Job Enquiry</option>
+                                            <option value="General Enquiry">General Enquiry</option>
+                                            <option value="Property Purchase">Property Purchase</option>
+                                            <option value="Channel Partner">Channel Partner</option>
+                                            <option value="Land Enquiry">Land Enquiry</option>
+                                            <option value="Others">Others</option>
+                                        </select>
+                                        <i class="fas fa-chevron-down position-absolute"
+                                            style="right: 15px; top: 50%; transform: translateY(-50%); pointer-events: none; color: #999;"></i>
+                                    </div>
+                                    <div class="form-check mb-4">
+                                        <input class="form-check-input" type="checkbox" id="terms" required>
+                                        <label class="form-check-label" for="terms">
+                                            I agree to the Terms & Conditions
+                                        </label>
+                                    </div>
+                                    <div class="text-center ">
+                                        <div class="cus-nav">
+                                            <button type="submit" class="btn-submit btn-text">
+                                                <span>Submit</span>
+                                                <span>Submit</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="whatsapp-container">
+                <a href="#" class="whatsapp-button" id="whatsappBtn">
+                    <div class="whatsapp-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.051 3.488" />
+                        </svg>
+                    </div>
+                </a>
+            </div>
+            <!-- Video Modal -->
+            <div id="videoModal" class="modal testi" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+                <div class="modal-content">
+                    <button class="modal-close" onclick="closeVideoModal()" aria-label="Close modal">&times;</button>
+                    <div class="video-wrapper">
+                        <iframe class="modal-video" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-overlay" id="searchOverlay">
+                <div class="search-container">
+                    <!-- <input type="text" class="search-input" placeholder="Search..." > -->
+                    <div class="row justify-content-center" id="searchInput">
+                        <div class="col-lg-12">
+                            <div class="property-search" id="propertySearchPanel">
+                                <button class="close-btn" onclick="closeSearch()">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                                <div class="row g-3 align-items-center">
+                                    <!-- Location Search -->
+                                    <div class="col-lg-3 col-md-6 position-relative">
+                                        <input style="background-color: #FCF8F1;" type="text" class="form-control"
+                                            id="locationSearch" placeholder="Search by City / Project"
+                                            autocomplete="off" onclick="toggleLocationDropdown()"
+                                            onkeyup="filterLocations()" onchange="toggleSubtext()">
+                                        <span class="property-subtext text-dark" style="left: 11%;">All Locations</span>
+                                        <span class="property-subicon"><i class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="locationDropdown">
+                                            <div class="location-item"
+                                                onclick="selectLocation('Lorem Heights (Central City)')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Lorem Heights (Central City)</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Downtown Plaza')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Downtown Plaza</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Riverside Towers')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Riverside Towers</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectLocation('Sunset Gardens')">
+                                                <i class="fas fa-map-marker-alt"></i>
+                                                <span>Sunset Gardens</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Property Type -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="propertyType"
+                                            placeholder="Property Type" readonly onclick="togglePropertyDropdown()"
+                                            onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="propertyDropdown">
+                                            <div class="location-item" onclick="selectProperty('Apartment')">
+                                                <span>Apartment</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('House')">
+                                                <span>House</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Villa')">
+                                                <span>Villa</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Condo')">
+                                                <span>Condo</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectProperty('Townhouse')">
+                                                <span>Townhouse</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Bedrooms -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="bedrooms" placeholder="Bedrooms"
+                                            readonly onclick="toggleBedroomsDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="bedroomsDropdown">
+                                            <div class="location-item" onclick="selectBedrooms('1 Bedroom')">
+                                                <span>1 Bedroom</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('2 Bedrooms')">
+                                                <span>2 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('3 Bedrooms')">
+                                                <span>3 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('4 Bedrooms')">
+                                                <span>4 Bedrooms</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectBedrooms('5+ Bedrooms')">
+                                                <span>5+ Bedrooms</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Price Range -->
+                                    <div class="col-lg-2 col-md-6 position-relative">
+                                        <input type="text" class="form-control" id="priceRange" placeholder="Price"
+                                            readonly onclick="togglePriceDropdown()" onchange="toggleSubtext()">
+                                        <span class="property-subtext">Any</span>
+                                        <span class="property-subicon text-white"><i
+                                                class="fas fa-angle-down"></i></span>
+                                        <div class="location-dropdown" id="priceDropdown">
+                                            <div class="location-item" onclick="selectPrice('Under 1Cr')">
+                                                <span>Under 1Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('2Cr')">
+                                                <span>2Cr</span>
+                                            </div>
+                                            <div class="location-item" onclick="selectPrice('3Cr')">
+                                                <span>3Cr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Search Button -->
+                                    <div class="col-lg-3 col-md-12">
+                                        <button class="btn btn-search w-100" onclick="searchProperties()">
+                                            <i class="fas fa-search me-2"></i>
+                                            Show All Results
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Toggle Button -->
+            <div class="multi-adv">
+                <div class="container">
+                    <div class="text-center">
+                        <button id="footerToggle" class="ft-toggle-btn">
+                            <img class="img-fluid" src="assets/img/icon/down-arrow.svg" alt="">
+                        </button>
+                        <div class="mul-ft-text">
+                            <p class="fw-bold fade-effect" fade-direction="bottom" fade-time="1.1">Gated Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Gated Community in
+                                Bangalore | Gated Community in Hosa Road, Bangalore | Gated Community in Electronic
+                                City, Bangalore | Gated Community in Sarjapur Road, Bangalore | Gated Community in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Luxury
+                                Apartments:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Luxury Apartments in
+                                Bangalore | Luxury Apartments in Hosa Road, Bangalore | Luxury Apartments in Electronic
+                                City, Bangalore | Luxury Apartments in Sarjapur Road, Bangalore | Luxury Apartments in
+                                Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Real Estate
+                                Developer:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Real Estate Developer
+                                in Bangalore | Real Estate Developer in Hosa Road, Bangalore | Real Estate Developer in
+                                Electronic City, Bangalore | Real Estate Developer in Sarjapur Road, Bangalore | Real
+                                Estate Developer in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Properties
+                                in Bangalore | Residential Properties in Hosa Road, Bangalore | Residential Properties
+                                in Electronic City, Bangalore | Residential Properties in Sarjapur Road, Bangalore |
+                                Residential Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Projects:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Projects in
+                                Bangalore | Residential Projects in Hosa Road, Bangalore | Residential Projects in
+                                Electronic City, Bangalore | Residential Projects in Sarjapur Road, Bangalore |
+                                Residential Projects in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Premium
+                                Properties:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Premium Properties in
+                                Bangalore | Premium Properties in Hosa Road, Bangalore | Premium Properties in
+                                Electronic City, Bangalore | Premium Properties in Sarjapur Road, Bangalore | Premium
+                                Properties in Koramangala, Bangalore</p>
+                            <p class="fw-bold fade-effect mt-3" fade-direction="bottom" fade-time="1.1">Residential
+                                Community:</p>
+                            <p class="fade-effect small" fade-direction="bottom" fade-time="1.2">Residential Community
+                                in Bangalore | Residential Community in Hosa Road, Bangalore | Residential Community in
+                                Electronic City, Bangalore | Residential Community in Sarjapur Road, Bangalore |
+                                Residential Community in Koramangala, Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="ft-main">
+                <div class="ft-container">
+                    <div class="row">
+                        <!-- Contact Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Contact Us</h6>
+                                <div class="ft-contact-info">
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-map-marker-alt ft-contact-icon"></i>
+                                        <div class="ft-contact-text">
+                                            Ramky House: 2JHM+3RQ, Service Rd, <br> Chelekare,Kalyan Nagar,<br>
+                                            Bengaluru, Karnataka 560043
+                                        </div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-phone ft-contact-icon"></i>
+                                        <div class="ft-contact-text">+91 8008791100</div>
+                                    </div>
+                                    <div class="ft-contact-item">
+                                        <i class="fas fa-envelope ft-contact-icon"></i>
+                                        <div class="ft-contact-text">common.digital@multigen.in</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Work With Us Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Work With Us</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Enquire</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Schedule A Site Visit</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Our Story Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Our Story</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">About Us</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Sustainability</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Design</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Projects Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Projects</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Residential</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Commercial</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Media Center Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Media Center</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">In The News</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Press Release</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Media Gallery</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Investor Section -->
+                        <div class="col-lg-2 col-md-6 col-12">
+                            <div class="ft-section">
+                                <h6 class="ft-section-title" data-splitting data-onovo-scroll>Investor Section</h6>
+                                <ul class="ft-list">
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Financials</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Investor Information</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Governance & Leadership</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">Compliances</a>
+                                    </li>
+                                    <li class="ft-list-item">
+                                        <a href="#" class="ft-list-link">CSR</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Social Media Section -->
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="ft-social-section">
+                                <div class="ft-social-title" data-splitting data-onovo-scroll>FOLLOW US ON</div>
+                                <div class="ft-social-links">
+                                    <a href="https://www.facebook.com/profile.php?id=61577350798417" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-facebook-f ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/multigen-india/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-linkedin ft-social-icon"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/multigenindia/" target="_blank"
+                                        class="ft-social-link">
+                                        <i class="fab fa-instagram ft-social-icon"></i>
+                                    </a>
+                                    <a href="#" class="ft-social-link">
+                                        <i class="fab fa-youtube ft-social-icon"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="copy-right" data-splitting data-onovo-scroll>
+                <a href="">Privacy Policy</a>|
+                <a href="">Terms of Use</a>|
+                <a href="">© 2025 MultiGen. All rights reserved.</a>
+            </div>
+            <!-- back to top -->
+            <div class="back-to-top">
+                <a href="#">
+                    <div class="back-toop-tooltip"><span>Back To Top</span></div>
+                    <img width="30px" class="img-fluid" src="assets/img/icon/scroll.svg" alt="">
+                </a>
+            </div>
+            <!-- Bootstrap JS -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <script src="assets/js/main.js"></script>
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+                crossorigin="anonymous"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollSmoother.min.js"></script>
+            <script src="assets/js/counter.js"></script>
+            <script src="assets/js/sout.js"></script>
+            <script src="assets/js/splitting.js"></script>
+            <script src="assets/js/fade.js"></script>
+            <script src="assets/js/text-ani.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.6/build/js/intlTelInput.min.js"></script>
+            <script>
+                window.$zoho = window.$zoho || {};
+                $zoho.salesiq = $zoho.salesiq || {
+                    ready: function () {}
+                }
+            </script>
+            <script id="zsiqscript"
+                src="https://salesiq.zohopublic.in/widget?wc=siqf3ec02b581b52087778443c9295773a772711a87023b9ca1881579a3fbd3606f"
+                defer></script>
+            <script>
+                const input = document.querySelector("#phone");
+                window.intlTelInput(input, {
+                    initialCountry: "in", // Set India as the initial country
+                    preferredCountries: ["in", "us", "gb"], // India will appear at the top
+                    onlyCountries: ["in", "us", "gb", "au", "ca", "de", "fr", "jp", "sg",
+                        "ae"
+                    ], // Include India and other common countries
+                    separateDialCode: true, // Shows the dial code separately (e.g., +91)
+                    showFlags: true, // Ensure flags are shown
+                    autoPlaceholder: "aggressive", // Show country-specific placeholder
+                    formatOnDisplay: true, // Format the number as you type
+                    geoIpLookup: callback => {
+                        fetch("https://ipapi.co/json")
+                            .then(res => res.json())
+                            .then(data => callback(data.country_code))
+                            .catch(() => callback("in")); // Fallback to India instead of US
+                    },
+                    loadUtils: () => import("/intl-tel-input/js/utils.js?1757425287804"),
+                });
+            </script>
+            <script>
+                // Function to open the video modal with a specific video URL
+                function openVideoModal(videoUrl) {
+                    console.log('Opening video modal with URL:', videoUrl);
+                    const modal = document.getElementById('videoModal');
+                    if (!modal) {
+                        console.error('Video modal not found');
+                        return;
+                    }
+                    modal.style.display = 'block';
+                    console.log('Modal display style set to block');
+
+                    // Ensure the video starts playing when the modal opens
+                    const iframe = modal.querySelector('iframe');
+                    if (!iframe) {
+                        console.error('Iframe not found in modal');
+                        return;
+                    }
+                    // Add autoplay parameter correctly whether URL already has parameters or not
+                    const separator = videoUrl.includes('?') ? '&' : '?';
+                    const videoSrc = videoUrl + separator + 'autoplay=1';
+                    console.log('Video source URL:', videoSrc);
+                    // Small delay to ensure the display is set before loading the video
+                    setTimeout(() => {
+                        iframe.src = videoSrc;
+                        console.log('Iframe source set');
+                    }, 100);
+                }
+
+                // Function to close the video modal
+                function closeVideoModal() {
+                    console.log('Closing video modal');
+                    const modal = document.getElementById('videoModal');
+                    if (!modal) {
+                        console.error('Video modal not found');
+                        return;
+                    }
+                    modal.style.display = 'none';
+
+                    // Stop the video when closing the modal
+                    const iframe = modal.querySelector('iframe');
+                    if (iframe) {
+                        iframe.src = '';
+                    }
+                    console.log('Video stopped');
+                }
+
+                // Close modal when clicking on the close button
+                document.addEventListener('DOMContentLoaded', function () {
+                    const closeBtn = document.querySelector('#videoModal .modal-close');
+                    if (closeBtn) {
+                        closeBtn.addEventListener('click', closeVideoModal);
+                    }
+
+                    // Close modal when clicking outside the video content
+                    const modal = document.getElementById('videoModal');
+                    modal.addEventListener('click', function (event) {
+                        if (event.target === modal) {
+                            closeVideoModal();
+                        }
+                    });
+
+                    // Close modal when pressing the escape key
+                    document.addEventListener('keydown', function (event) {
+                        if (event.key === 'Escape') {
+                            const modal = document.getElementById('videoModal');
+                            if (modal.style.display === 'block') {
+                                closeVideoModal();
+                            }
+                        }
+                    });
+                });
+            </script>
+        </main>
+    </div>
+</body>
+
+</html>
